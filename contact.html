@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio</title>
+  <meta name="description" content="ポートフォリオサイトです。" />
+  <meta name="viewport" content="width=device-width" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap"
+    rel="stylesheet"
+  />
+  <link href="global.css" rel="stylesheet" />
+  <link href="styles.css" rel="stylesheet" />
+  <meta name="robots" content="noindex" />
+</head>
+
+<body>
+  <div class="page-transition"></div>
+  <header class="header">
+    <a class="header-logo" href="index.html">
+      <img src="logo.png" width="90" height="19" alt="ロゴ" />
+    </a>
+
+    <input type="checkbox" id="menu-btn-check" class="menu-btn-check">
+
+<label for="menu-btn-check" class="toggle-menu-button">
+  <span></span>
+</label>
+
+    <div class="header-site-menu">
+      <nav class="site-menu">
+        <ul>
+          <li><a href="index.html#service">Service</a></li>
+          <li><a href="index.html#works">Works</a></li>
+          <li><a href="index.html#about">About</a></li>
+        </ul>
+
+        <a href="contact.html" class="flat-button">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main2">
+    <div class="page-title">
+      <h1>Contact</h1>
+      <p>お問い合わせ</p>
+    </div>
+
+    <div class="information">
+ 
+
+    <section id="contact">
+  <div class="section-title">
+    <h2>Contact</h2>
+    <p>お問い合わせ</p>
+  </div>
+
+  <div class="contact-container">
+    <form class="contact-form">
+
+      <label for="name">お名前</label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="お名前を入力してください"
+        required
+      >
+
+      <label for="email">メールアドレス</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="example@email.com"
+        required
+      >
+
+      <label for="message">お問い合わせ内容</label>
+      <textarea
+        id="message"
+        name="message"
+        rows="6"
+        placeholder="お問い合わせ内容をご入力ください"
+        required
+      ></textarea>
+
+      <button type="submit">送信する</button>
+
+    </form>
+  </div>
+</section>
+    </div>
+
+    
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p class="cpyright">
+      <small>&copy;Momoka</small>
+    </p>
+
+    <script src="toggle-menu.js"></script>
+  </footer>
+</body>
+</html>
